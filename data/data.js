@@ -2,10 +2,6 @@ const graphData = [
    {
       "history" : [
          [
-            "d6524aaca2ff07876657ae2b323f24be4874944b",
-            "2026-09-10T00:09:47Z"
-         ],
-         [
             "8ce4ef6cb6f871616146b9fe26d2a5ae594e94fe",
             "2026-09-11T00:10:41Z"
          ],
@@ -144,16 +140,16 @@ const graphData = [
          [
             "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
             "2026-12-07T00:18:46Z"
+         ],
+         [
+            "f13cc2263db2091fb4650f8029eb334455cbde33",
+            "2026-12-10T00:29:18Z"
          ]
       ],
       "name" : "nixos-unstable"
    },
    {
       "history" : [
-         [
-            "0c2af9d27e67eef9db365d86ed0fecf7ce3558ca",
-            "2026-09-10T00:09:48Z"
-         ],
          [
             "3824e02a19d7dccf95c30aa1cab8c857323d2201",
             "2026-09-11T00:10:42Z"
@@ -417,16 +413,16 @@ const graphData = [
          [
             "9aa2ed1cc2cd64eb23d046ac943f5fa9c95ac1ea",
             "2026-12-09T00:12:36Z"
+         ],
+         [
+            "7f0bb6efa66df28ccfc23adaf1f13a4587e755c1",
+            "2026-12-10T00:29:19Z"
          ]
       ],
       "name" : "nixos-unstable-small"
    },
    {
       "history" : [
-         [
-            "a391f95d4557d685fd8e5dc0d4b1f9271aa2f342",
-            "2026-09-10T00:10:00Z"
-         ],
          [
             "d5dfd8e6716dde34398bc14bc87c10dece9c8c68",
             "2026-09-11T00:10:56Z"
@@ -594,6 +590,10 @@ const graphData = [
          [
             "9166c1c574e359658c018c4a8a852ded7e553a18",
             "2026-12-09T00:12:47Z"
+         ],
+         [
+            "81aaf405385a4a2b475fa9983647adf5e057f87b",
+            "2026-12-10T00:29:28Z"
          ]
       ],
       "name" : "nixpkgs-unstable"
@@ -656,6 +656,10 @@ const graphData = [
          [
             "885fcb6659816132fb3fecff29f2f7e099b08015",
             "2026-12-09T00:12:35Z"
+         ],
+         [
+            "6da8c6fb5be2323dccd4e24f4f831049c6ff0c7a",
+            "2026-12-10T00:29:17Z"
          ]
       ],
       "name" : "nixos-26.11-small"
@@ -683,10 +687,6 @@ const graphData = [
    },
    {
       "history" : [
-         [
-            "6aefcda9401be8acc2b74244fb3b37520ea1f0a8",
-            "2026-09-10T00:09:45Z"
-         ],
          [
             "d58a46e3bc02d91ebe04667f8397752a749c0024",
             "2026-09-11T00:10:39Z"
@@ -868,10 +868,6 @@ const graphData = [
    },
    {
       "history" : [
-         [
-            "67a020a4b46c01bf3d6eaa1bdcdcfe7651999c3e",
-            "2026-09-10T00:09:46Z"
-         ],
          [
             "7e289e821c32a3031dd01dc653fc4341aa0b4f3e",
             "2026-09-11T00:10:40Z"
@@ -1123,16 +1119,16 @@ const graphData = [
          [
             "bdf5aa134c59fc0bf781b70d88918b7e6802e7f5",
             "2026-12-09T00:12:34Z"
+         ],
+         [
+            "a98cb21adce95802b099d29d8bcf863c14ebec9f",
+            "2026-12-10T00:29:16Z"
          ]
       ],
       "name" : "nixos-26.05-small"
    },
    {
       "history" : [
-         [
-            "104a7c61006cd22d11c0379663afee90c62273ab",
-            "2026-09-10T00:10:00Z"
-         ],
          [
             "d58a46e3bc02d91ebe04667f8397752a749c0024",
             "2026-09-11T00:10:55Z"
@@ -1292,6 +1288,10 @@ const graphData = [
          [
             "04967369f959c95053d8a64d7b979bbdcc65e677",
             "2026-12-08T00:21:07Z"
+         ],
+         [
+            "a98cb21adce95802b099d29d8bcf863c14ebec9f",
+            "2026-12-10T00:29:27Z"
          ]
       ],
       "name" : "nixpkgs-26.05-darwin"
