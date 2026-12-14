@@ -405,6 +405,10 @@ const graphData = [
          [
             "bee1171e669dc9ecb2062239e16aff353f08a928",
             "2026-12-13T00:56:17Z"
+         ],
+         [
+            "42119f4a80cf6c17bfbc47da81c7ca3c960ae939",
+            "2026-12-14T00:10:07Z"
          ]
       ],
       "name" : "nixos-unstable-small"
@@ -578,6 +582,10 @@ const graphData = [
          [
             "aa994752b26810444f71141fd14eb427c0748824",
             "2026-12-13T00:56:26Z"
+         ],
+         [
+            "5845f98838c97f955775009bea141c8e442b692c",
+            "2026-12-14T00:10:16Z"
          ]
       ],
       "name" : "nixpkgs-unstable"
@@ -603,6 +611,10 @@ const graphData = [
          [
             "66c57d8321982360dbdfea29dc7815778ae28b97",
             "2026-12-13T00:56:16Z"
+         ],
+         [
+            "ff8c1669a92f2e940794464130164ea73ed8c9a6",
+            "2026-12-14T00:10:05Z"
          ]
       ],
       "name" : "nixos-26.11"
@@ -677,6 +689,10 @@ const graphData = [
          [
             "5160d23fef324a7b170031828ec09dba6cf78e31",
             "2026-12-13T00:56:26Z"
+         ],
+         [
+            "58e53358af19e473a0a55e705e06bcd553336db3",
+            "2026-12-14T00:10:16Z"
          ]
       ],
       "name" : "nixpkgs-26.11"
@@ -854,6 +870,10 @@ const graphData = [
          [
             "1a679097240bd2402722c2ee3340320ee9b770c5",
             "2026-12-13T00:56:15Z"
+         ],
+         [
+            "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
+            "2026-12-14T00:10:04Z"
          ]
       ],
       "name" : "nixos-26.05"
@@ -1107,6 +1127,10 @@ const graphData = [
          [
             "7e1c7e7af07d7fbf59ad6068ae4c96f4eb85a2c4",
             "2026-12-13T00:56:15Z"
+         ],
+         [
+            "509deb0f14dcaec7d3352adf46ed2b56f4421a1e",
+            "2026-12-14T00:10:05Z"
          ]
       ],
       "name" : "nixos-26.05-small"
@@ -1272,6 +1296,10 @@ const graphData = [
          [
             "7e1c7e7af07d7fbf59ad6068ae4c96f4eb85a2c4",
             "2026-12-13T00:56:25Z"
+         ],
+         [
+            "9338f65de96e9bbec48f5ca71bdffd197cc3becc",
+            "2026-12-14T00:10:15Z"
          ]
       ],
       "name" : "nixpkgs-26.05-darwin"
