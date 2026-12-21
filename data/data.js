@@ -401,6 +401,10 @@ const graphData = [
          [
             "65f9a5f6d425dbe305d68d05b38ed47e2d852511",
             "2026-12-20T00:28:32Z"
+         ],
+         [
+            "27748b90c0047314fd8dd831b553d6c313ac44ea",
+            "2026-12-21T00:05:53Z"
          ]
       ],
       "name" : "nixos-unstable-small"
@@ -623,6 +627,10 @@ const graphData = [
          [
             "d33083e70a19ddc785e800fe616d5458c4651efb",
             "2026-12-19T00:12:43Z"
+         ],
+         [
+            "278fc0985ac9e8660f513971a9192699f0b63dd1",
+            "2026-12-21T00:05:52Z"
          ]
       ],
       "name" : "nixos-26.11"
@@ -696,6 +704,10 @@ const graphData = [
          [
             "29a213d880ab6d0a6bee531203a7d47900fa7115",
             "2026-12-20T00:28:30Z"
+         ],
+         [
+            "b04b446c61e3dc1a48f1e0784a6c73b570ce3b8e",
+            "2026-12-21T00:05:53Z"
          ]
       ],
       "name" : "nixos-26.11-small"
@@ -741,6 +753,10 @@ const graphData = [
          [
             "21757821b3c182b13d9a7eea3d907e0e8b2a83c3",
             "2026-12-20T00:28:43Z"
+         ],
+         [
+            "f151429ca73dfc086c6272215abe2599278baae2",
+            "2026-12-21T00:06:01Z"
          ]
       ],
       "name" : "nixpkgs-26.11"
@@ -1167,6 +1183,10 @@ const graphData = [
          [
             "ef82429495c633bdcd2021b0b42256d16ac9dffe",
             "2026-12-20T00:28:29Z"
+         ],
+         [
+            "d2e51f67d787ed4a073f4da9f7e8c7ee0351e1fb",
+            "2026-12-21T00:05:52Z"
          ]
       ],
       "name" : "nixos-26.05-small"
@@ -1340,6 +1360,10 @@ const graphData = [
          [
             "ef82429495c633bdcd2021b0b42256d16ac9dffe",
             "2026-12-20T00:28:43Z"
+         ],
+         [
+            "b0d2254668e0c2a844b4fdfbcc1706d2f204f75f",
+            "2026-12-21T00:06:01Z"
          ]
       ],
       "name" : "nixpkgs-26.05-darwin"
